@@ -9117,7 +9117,7 @@ GameObject:
   - component: {fileID: 1951755438}
   - component: {fileID: 1951755437}
   m_Layer: 0
-  m_Name: Goal
+  m_Name: Pole
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9132,9 +9132,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1951755436}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: affc194fc4b10114294484221749ed66, type: 3}
+  m_Script: {fileID: 11500000, guid: eb18e3cda1201c664733cd31a3e394f8, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Goal
+  m_EditorClassIdentifier: Assembly-CSharp::PoleSound
+  poleClip: {fileID: 8300000, guid: 1d6c4981d5e685d4eac3c47e6833e6d2, type: 3}
 --- !u!61 &1951755438
 BoxCollider2D:
   m_ObjectHideFlags: 0
